@@ -33,7 +33,7 @@ const menuToggle = document.querySelector('.menu-toggle');
         const content = entry.querySelector('.adventure-entry-content');
         if (!content) return;
         requestAnimationFrame(function () {
-          content.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          window.smoothScrollTo(content);
         });
       });
     });
@@ -122,5 +122,5 @@ const menuToggle = document.querySelector('.menu-toggle');
       window.requestAnimationFrame(updateBackToTop);
     }, { passive: true });
     backToTop.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.smoothScrollTo(0);
     });

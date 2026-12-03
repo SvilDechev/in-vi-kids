@@ -177,18 +177,6 @@ document.querySelectorAll('.news-toggle').forEach(function (button) {
       card.classList.toggle('is-expanded', !isExpanded);
     });
 
-    // Links from the hero banners open the relevant news item instead of
-    // jumping to an unrelated section.
-    document.querySelectorAll('.hero-banner a[href^="#news"]').forEach(function (link) {
-      link.addEventListener('click', function (event) {
-        event.preventDefault();
-        const target = document.querySelector(link.getAttribute('href'));
-        if (!target) return;
-        const button = target.querySelector('.news-toggle');
-        if (button && button.getAttribute('aria-expanded') !== 'true') button.click();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-    });
     const backToTop = document.getElementById('backToTop');
 
     const header = document.querySelector('.site-header');
@@ -215,8 +203,5 @@ document.querySelectorAll('.news-toggle').forEach(function (button) {
     }, { passive: true });
 
     backToTop.addEventListener('click', function () {
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-      });
+      window.smoothScrollTo(0);
     });
