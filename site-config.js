@@ -14,15 +14,15 @@
     emailHref: "mailto:in.vi.kids.bg@gmail.com",
     facebookUrl: "https://www.facebook.com/share/1D1tHALR4r/",
     instagramUrl: "https://www.instagram.com/in_vi_kids/",
-    addressStreet: "ул. „проф. Милко Бичев“ 1",
+    addressStreet: "бул. „Мадрид“ 19А, София",
     addressArea: "до метростанция „Театрална“, София",
-    addressIntro: "Ще ни намерите на ул. „проф. Милко Бичев“ 1, София, в непосредствена близост до парк Заимов.",
+    addressIntro: "Ще ни намерите на ${addressStreet}“, София, в непосредствена близост до парк Заимov.",
     contactHeading: "IN-VI Kids се намира до метростанция „Театрална“.",
     brandHomeLabel: "IN-VI Kids - начало",
     metroDetails: "Линия 3 · метростанция „Театрална“",
     busDetails: "11 · 213 · 404",
     tramDetails: "20 · 21 · 22",
-    mapEmbedUrl: "https://www.google.com/maps?q=%D1%83%D0%BB.%20%D0%BF%D1%80%D0%BE%D1%84.%20%D0%9C%D0%B8%D0%BB%D0%BA%D0%BE%20%D0%91%D0%B8%D1%87%D0%B5%D0%B2%201%2C%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F&output=embed"
+    mapEmbedUrl: "https://www.google.com/maps?q=%D0%B1%D1%83%D0%BB.%20%D0%9C%D0%B0%D0%B4%D1%80%D0%B8%D0%B4%2019%D0%90%2C%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F&output=embed"
   });
 
   const setConfiguredText = () => {
